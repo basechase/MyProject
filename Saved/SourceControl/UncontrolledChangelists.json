@@ -1,0 +1,18 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/s248053/Documents/Unreal Projects/MyProject/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"C:/Users/s248053/Documents/Unreal Projects/MyProject/Content/CoinBoy/_Coin.uasset",
+				"C:/Users/s248053/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/C/DP/MO196OI01BNHH01GTHB0MB.uasset",
+				"C:/Users/s248053/Documents/Unreal Projects/MyProject/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"C:/Users/s248053/Documents/Unreal Projects/MyProject/Content/CoinBoy/BP_PlayerState.uasset",
+				"C:/Users/s248053/Documents/Unreal Projects/MyProject/Content/ThirdPerson/Maps/ThirdPersonMap.umap",
+				"C:/Users/s248053/Documents/Unreal Projects/MyProject/Content/CoinBoy/bp_ObstacleCourseGame.uasset"
+			]
+		}
+	]
+}
